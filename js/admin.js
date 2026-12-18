@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
 
-  const auth = await apiRequest("verifyAdmin", {
+  const auth = await apiRequest("requireAdmin", {
     token: adminToken
   });
 
